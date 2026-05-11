@@ -1,0 +1,77 @@
+﻿[36mvite v5.0.0 [32mbuilding for production...[36m[39m
+transforming...
+node.exe : 
+Au caractère Ligne:1 : 1
++ & "C:\Program 
+Files\nodejs/node.exe" "C:\
+Users\User\AppData\Roaming\
+n ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (:St  
+  ring) [], RemoteExcept   
+ ion
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+[1m[33mwarn[39m[22m - 
+The class 
+`duration-[250ms]` is 
+ambiguous and matches 
+multiple utilities.
+[1m[33mwarn[39m[22m - 
+If this is content and not 
+a class, replace it with `d
+uration-&lsqb;250ms&rsqb;` 
+to silence this warning.
+
+[1m[33mwarn[39m[22m - 
+The class `ease-[cubic-bezi
+er(0.4,0,0.2,1)]` is 
+ambiguous and matches 
+multiple utilities.
+[1m[33mwarn[39m[22m - 
+If this is content and not 
+a class, replace it with `e
+ase-&lsqb;cubic-bezier(0.4,
+0,0.2,1)&rsqb;` to silence 
+this warning.
+[32mÔ£ô[39m 53 modules transformed.
+[31mCould not resolve 
+"./components/PaymentForm" 
+from "src/Pages/payement-re
+ceipt-systeme/index.jsx"[3
+9m
+file: [36mC:/Users/User/re
+ntspot/src/Pages/payement-r
+eceipt-systeme/index.jsx[3
+9m
+[31merror during build:
+RollupError: Could not 
+resolve 
+"./components/PaymentForm" 
+from "src/Pages/payement-re
+ceipt-systeme/index.jsx"
+    at getRollupError (file
+:///C:/Users/User/rentspot/
+node_modules/vite/node_modu
+les/rollup/dist/es/shared/p
+arseAst.js:402:41)
+    at error (file:///C:/Us
+ers/User/rentspot/node_modu
+les/vite/node_modules/rollu
+p/dist/es/shared/parseAst.j
+s:398:42)
+    at ModuleLoader.handleI
+nvalidResolvedId (file:///C
+:/Users/User/rentspot/node_
+modules/vite/node_modules/r
+ollup/dist/es/shared/node-e
+ntry.js:21710:24)
+    at file:///C:/Users/Use
+r/rentspot/node_modules/vit
+e/node_modules/rollup/dist/
+es/shared/node-entry.js:216
+70:26[39m
