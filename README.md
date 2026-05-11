@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React
 
 A modern React-based project utilizing the latest frontend technologies and tools for building responsive web applications.
@@ -98,3 +99,7 @@ Build the application for production:
 npm run build
 ```
 
+=======
+# RentSpot
+7to partiyatkom hna 
+>>>>>>> e22f156582903df497d37e74e0fcf8ddb167e55d

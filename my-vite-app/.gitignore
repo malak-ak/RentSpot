@@ -45,3 +45,13 @@ yarn-error.log
 # OS files
 .DS_Store
 Thumbs.db
+# env
+.env
+
+# logs
+*.log
+error.txt
+build-log*.txt
+
+# dependencies
+node_modules
